@@ -1,0 +1,13 @@
+# Versions observed in the uploaded Colab notebook.
+pycaret==4.0.0a8
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+joblib==1.6.0
+
+# Required for plotting and the optional classifiers in the recorded run.
+# Their exact versions were not captured in the uploaded notebook.
+matplotlib
+xgboost
+lightgbm
