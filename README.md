@@ -30,8 +30,6 @@ The notebook contains saved outputs for all seven sections:
 
 Source: [UCI Abalone dataset](https://archive.ics.uci.edu/dataset/1/abalone).
 
-The notebook downloads the source data directly. A separate dataset upload is unnecessary.
-
 | Column | Type | Role |
 |---|---|---|
 | Sex | Categorical: F, I, M | Target |
@@ -44,7 +42,7 @@ The notebook downloads the source data directly. A separate dataset upload is un
 | Shell_weight | Numerical | Input |
 | Rings | Numerical | Input |
 
-All eight input features are retained. The inspection found no missing values or duplicate records. Target categories are label-encoded. There are 1,307 females, 1,342 infants, and 1,528 males.
+All eight input features were retained. The inspection found no missing values or duplicate records. Target categories are label-encoded. There are 1,307 females, 1,342 infants, and 1,528 males.
 
 ## Method
 
