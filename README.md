@@ -81,7 +81,6 @@ The model correctly classified 709 of 1,254 test records. Infant recall was 83.1
 
 - [UCI Machine Learning Repository: Abalone](https://archive.ics.uci.edu/dataset/1/abalone)
 - [PyCaret classification notebook template](https://github.com/pycaret/pycaret/blob/main/notebooks/01_classification.ipynb)
-- [scikit-learn](https://scikit-learn.org/)
 
 ## Licence
 
