@@ -55,27 +55,31 @@ All eight input features were retained. The inspection found no missing values o
 | Model stage | Cross-validation accuracy |
 |---|---:|
 | Original MLP | 55.80% |
-| Tuned MLP | 56.42% |
+| Tuned MLP | 56.69% |
 
 | Test metric | Tuned MLP |
 |---|---:|
-| Accuracy | 0.5654 |
-| AUC | 0.7656 |
-| Weighted recall | 0.5654 |
-| Weighted precision | 0.5542 |
-| Weighted F1 | 0.5379 |
-| Kappa | 0.3409 |
-| MCC | 0.3530 |
+| Accuracy | 57.58% |
+| AUC | 0.7636 |
+| Weighted recall | 0.5758 |
+| Weighted precision | 0.5721 |
+| Weighted F1 | 0.5666 |
+| Kappa | 0.3574 |
+| MCC | 0.3625 |
 
-Best settings among the five combinations tested: `hidden_layer_sizes=(50,)`, `activation="relu"`, `alpha=0.01`, and `learning_rate_init=0.01`.
+Best settings among the 30 combinations tested:
+`hidden_layer_sizes=(50, 50)`, `activation="tanh"`,
+`alpha=0.01`, and `learning_rate_init=0.001`.
 
-The model correctly classified 709 of 1,254 test records. Infant recall was 83.13%, female recall was 22.96%, and male recall was 61.87%. The most frequent error was predicting females as males (246 records). The small tuning search and uneven performance across categories are limitations. These results apply to this split and recorded environment.
-## Running the Notebook
+The model correctly classified 722 of 1,254 test records.
+Recall was 77.67% for infants, 60.78% for males, and 33.16%
+for females. The most frequent error was predicting females
+as males, affecting 227 records.
 
-1. Open `Project_2_Abalone_Classification.ipynb` in Google Colab.
-2. Run the installation cell, then execute the remaining cells in order. The dataset downloads automatically.
-3. Review the model comparison, tuning results, and test-set evaluation.
-4. Confirm that Part 6 displays `Restored predictions match: True`.
+The notebook includes a confusion matrix with counts and
+percentages, and a bar chart comparing precision, recall,
+and F1 across categories. Distinguishing females from males
+remains a limitation.
 
 ## Acknowledgements
 
