@@ -12,6 +12,17 @@ This project investigates how machine learning can classify abalones into female
 
 **Pending:** Add the public YouTube or Loom link after recording the five-minute presentation. Replace this notice before final submission.
 
+## Interactive Demo
+https://huggingface.co/spaces/MirSharaf25/Abalone-Classifier
+
+The Hugging Face application lets users enter eight measurements
+or select an example to obtain a predicted category and probability
+scores.
+
+The trained model's preprocessing values, neural network weights,
+and category mapping were exported from the saved PKL files into
+`model.json`. The webpage loads these parameters and calculates
+predictions directly in the browser.
 ## Notebook
 
 [View the completed notebook](Project_2_Abalone_Classification.ipynb)
@@ -78,17 +89,6 @@ as males, affecting 227 records.
 
 The notebook includes a confusion matrix with counts and percentages, and a bar chart comparing precision, recall, and F1 across categories. Distinguishing females from males remains a limitation.
 
-## Interactive Demo
-https://huggingface.co/spaces/MirSharaf25/Abalone-Classifier
-
-The Hugging Face application lets users enter eight measurements
-or select an example to obtain a predicted category and probability
-scores.
-
-The trained model's preprocessing values, neural network weights,
-and category mapping were exported from the saved PKL files into
-`model.json`. The webpage loads these parameters and calculates
-predictions directly in the browser.
 
 ## Acknowledgements
 
