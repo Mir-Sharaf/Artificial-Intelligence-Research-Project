@@ -10,7 +10,7 @@ This project investigates how machine learning can classify abalones into female
 
 ## Video presentation
 
-**Pending:** Add the public YouTube or Loom link after recording the five-minute presentation. Replace this notice before final submission.
+https://youtu.be/okNtX7SOIBw
 
 ## Interactive Demo
 https://huggingface.co/spaces/MirSharaf25/Abalone-Classifier
